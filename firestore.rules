@@ -11,7 +11,7 @@ service cloud.firestore {
         && request.resource.data.phone is string && request.resource.data.phone.size() < 30
         && request.resource.data.wilaya is string && request.resource.data.wilaya.size() < 120;
       // Vous seul pouvez lire et modifier
-      allow read, update, delete: if request.auth != null && request.auth.uid == 'COLLEZ_VOTRE_UID';
+      allow read, update, delete: if request.auth != null && request.auth.uid == 'bK5yX4GauxacGq3m6fNcCoxGE1U2';
     }
   }
 }
